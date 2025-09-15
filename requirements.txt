@@ -1,0 +1,7 @@
+guardrails-ai
+python-dotenv
+openai
+requests
+httpx
+langchain-openai
+guardrails-ai[api]

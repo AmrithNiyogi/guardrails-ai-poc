@@ -1,0 +1,9 @@
+guardrails hub install hub://guardrails/regex_match
+guardrails hub install hub://guardrails/competitor_check
+guardrails hub install hub://guardrails/toxic_language
+guardrails hub install hub://guardrails/valid_python (not working)
+guardrails hub install hub://guardrails/llm_critic
+guardrails hub install hub://guardrails/valid_json
+guardrails hub install hub://guardrails/ban_list
+guardrails hub install hub://arize-ai/llm_rag_evaluator
+guardrails hub install hub://guardrails/gibberish_text
